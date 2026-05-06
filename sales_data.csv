@@ -1,0 +1,13 @@
+order_date,customer_id,region,product,revenue
+2026-01-05,C001,East,Laptop,1200
+2026-01-10,C002,West,Phone,800
+2026-01-12,C003,South,Tablet,600
+2026-02-01,C001,East,Monitor,300
+2026-02-05,C004,North,Laptop,1400
+2026-02-10,C002,West,Tablet,700
+2026-03-01,C005,South,Phone,900
+2026-03-07,C003,South,Laptop,1500
+2026-03-15,C006,East,Phone,750
+2026-04-01,C007,North,Tablet,650
+2026-04-08,C004,North,Monitor,350
+2026-04-20,C001,East,Laptop,1300
